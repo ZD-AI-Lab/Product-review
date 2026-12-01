@@ -15,8 +15,7 @@ AI时代，每个人都需要AI计算机，每个业务都需要接入AI模型�
 
 <h2 tabindex="-1" class="heading-element" dir="auto">✨ 评测视频</h2>
 
-<img width="1206" height="1069" alt="05329245905c810236c080fc332e9b4e" src="https://github.com/user-attachments/assets/4ac1a230-9e6f-4ab8-901d-dac5b80daa4e" />
-
+<img width="2412" height="1060" alt="未标题-1" src="https://github.com/user-attachments/assets/767d0d06-ece7-4c84-ba47-b98623a000d9" />
 
 
 ============================================================================================
